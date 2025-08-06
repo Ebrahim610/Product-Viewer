@@ -41,14 +41,15 @@ fun productDetail(product:Product){
                 text = "$${product.price}",
                 color = Color(0xFFBB86FC)
             )
-            Spacer(modifier = Modifier.height(8.dp))
+            Spacer(modifier = Modifier.height(10.dp))
             Text(
+                modifier = Modifier.padding(horizontal = 16.dp),
                 text = product.description,
                 color = Color.LightGray.copy(alpha = 0.9f),
                 fontSize = 14.sp,
                 lineHeight = 20.sp,
-                textAlign = TextAlign.Center,
-                modifier = Modifier.padding(horizontal = 16.dp)
+                textAlign = TextAlign.Center
+
             )
         }
     }
